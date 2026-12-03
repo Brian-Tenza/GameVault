@@ -1,2 +1,15 @@
 # GameVault
-Este es un repositorio creado para el Proyecto intermodular de DAW. El nombre de la aplicación es GameVault
+
+Aplicación para gestionar una biblioteca personal de videojuegos.
+
+## Objetivos de la aplicación
+Añadir, consultar, eliminar, y modificar videojuegos.
+
+## Tecnologías previstas
+-Pyton
+-MySQL
+-Flask
+-HTML y CSS
+
+## Estado del proyecto
+Primer trimestre: análisis y diseño.
